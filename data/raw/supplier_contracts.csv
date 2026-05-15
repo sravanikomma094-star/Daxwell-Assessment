@@ -1,0 +1,9 @@
+supplier_id,supplier_name,category,contract_terms_json
+SUP-001,Supplier 001,Logistics,"{""payment_terms_days"": 75, ""service_level_pct"": 0.926, ""rebate_pct"": 0.03}"
+SUP-002,Supplier 002,Logistics,"{""payment_terms_days"": 45, ""service_level_pct"": 0.948, ""rebate_pct"": 0.026}"
+SUP-003,Supplier 003,Components,"{""payment_terms_days"": 60, ""service_level_pct"": 0.917, ""rebate_pct"": 0.015}"
+SUP-004,Supplier 004,Packaging,"{""payment_terms_days"": 30, ""service_level_pct"": 0.976, ""rebate_pct"": 0.04}"
+SUP-005,Supplier 005,Logistics,"{""payment_terms_days"": 45, ""service_level_pct"": 0.926, ""rebate_pct"": 0.056}"
+SUP-006,Supplier 006,Packaging,"{""payment_terms_days"": 60, ""service_level_pct"": 0.926, ""rebate_pct"": 0.025}"
+SUP-007,Supplier 007,Components,"{""payment_terms_days"": 75, ""service_level_pct"": 0.915, ""rebate_pct"": 0.036}"
+SUP-008,Supplier 008,Components,"{""payment_terms_days"": 60, ""service_level_pct"": 0.979, ""rebate_pct"": 0.031}"

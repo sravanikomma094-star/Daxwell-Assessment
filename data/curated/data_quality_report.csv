@@ -1,0 +1,11 @@
+dataset,check_name,passed
+orders,required_columns_present,True
+orders,order_id_unique,True
+orders,quantity_positive,True
+orders,unit_price_positive,True
+orders,discount_between_0_and_1,True
+orders,order_date_parseable,True
+supplier_contracts,supplier_id_unique,True
+supplier_contracts,contract_terms_present,True
+supplier_contracts,payment_terms_within_policy,True
+supplier_contracts,service_level_between_0_and_1,True
